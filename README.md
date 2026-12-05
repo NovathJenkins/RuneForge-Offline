@@ -1,17 +1,20 @@
-# RuneForge Offline
+# RuneBox
 
-Download **[RuneForge Offline 1.22.6 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.22.6/RuneForge-Offline-1.22.6-Windows-x64.zip)**.
+Download **[RuneBox 1.22.9 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.22.9/RuneBox-1.22.9-Windows-x64.zip)**.
 
-1. Extract the whole ZIP to a permanent folder.
-2. Run **Enable Offline Network Lock.cmd** once and accept Windows administrator setup.
-3. Run **Play Offline Game.cmd**, then choose **Creative** or **Ironman**.
-4. Use **Stop Offline Game.cmd** to save and exit.
+1. Click the **Windows download** above. You do not need GitHub's **Code** button or the **Source code** ZIP.
+2. Right-click the downloaded ZIP and choose **Extract All**. Open the extracted **RuneBox** folder.
+3. Double-click **RuneBox.cmd** (Windows may show it as **RuneBox**), then choose **Creative** or **Ironman**.
+
+First launch handles setup. Approve the Windows administrator prompt for the offline network lock. A **RuneBox** desktop shortcut is added for next time. No account, Java installation, or command-line steps are needed.
+
+Close the game with **X** to save and stop the local server. **Log out** to return to the character chooser. Keep the extracted folder to preserve your progress; do not play from inside the ZIP.
 
 ## Updating an existing installation
 
-Run **Update RuneForge.cmd** in your existing game folder. It saves/closes the game, downloads only the changed files for each missed release, verifies checksums and keeps your Creative/Ironman saves and plugin settings. Application and user-data backups are retained under `.offline/update-backups`. If a copy is interrupted, run the updater again to recover before playing.
+Run **Update RuneBox.cmd** in your existing game folder. Older installations use **Update RuneForge.cmd** for the first update to RuneBox. The updater saves and closes the game, downloads changed files, verifies checksums and keeps your Creative and Ironman saves and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
 
-Already on 1.0.0? Download **[the small updater ZIP](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.22.6/RuneForge-Updater.zip)** and extract its contents into your existing `RuneForge-Offline` folder, beside `Play Offline Game.cmd`. Then run **Update RuneForge.cmd**. Do not replace your installation with a new empty game folder.
+If your installation has no updater, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.22.9/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Run **Update RuneBox.cmd** from that folder to keep your progress.
 
 Only the manually launched updater contacts GitHub. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
 
