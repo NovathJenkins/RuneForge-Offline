@@ -1,6 +1,6 @@
 # RuneForge Offline
 
-Download **[RuneForge Offline 1.21.9 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.21.9/RuneForge-Offline-1.21.9-Windows-x64.zip)**.
+Download **[RuneForge Offline 1.22.0 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.22.0/RuneForge-Offline-1.22.0-Windows-x64.zip)**.
 
 1. Extract the whole ZIP to a permanent folder.
 2. Run **Enable Offline Network Lock.cmd** once and accept Windows administrator setup.
@@ -11,7 +11,7 @@ Download **[RuneForge Offline 1.21.9 for Windows x64](https://github.com/NovathJ
 
 Run **Update RuneForge.cmd** in your existing game folder. It saves/closes the game, downloads only the changed files for each missed release, verifies checksums and keeps your Creative/Ironman saves and plugin settings. Application and user-data backups are retained under `.offline/update-backups`. If a copy is interrupted, run the updater again to recover before playing.
 
-Already on 1.0.0? Download **[the small updater ZIP](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.21.9/RuneForge-Updater.zip)** and extract its contents into your existing `RuneForge-Offline` folder, beside `Play Offline Game.cmd`. Then run **Update RuneForge.cmd**. Do not replace your installation with a new empty game folder.
+Already on 1.0.0? Download **[the small updater ZIP](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.22.0/RuneForge-Updater.zip)** and extract its contents into your existing `RuneForge-Offline` folder, beside `Play Offline Game.cmd`. Then run **Update RuneForge.cmd**. Do not replace your installation with a new empty game folder.
 
 Only the manually launched updater contacts GitHub. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
 
