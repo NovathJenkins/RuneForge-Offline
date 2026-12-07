@@ -1,10 +1,12 @@
 # RuneBox
 
-Download **[RuneBox 1.26.6 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.26.6/RuneBox-1.26.6-Windows-x64.zip)**.
+## New installations
 
-1. Click the **Windows download** above. You do not need GitHub's **Code** button or the **Source code** ZIP.
-2. Right-click the downloaded ZIP and choose **Extract All**. Open the extracted **RuneBox** folder.
-3. Double-click **RuneBox.cmd** (Windows may show it as **RuneBox**), then choose **Creative** or **Ironman**.
+1. [Download RuneBox for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.26.6/RuneBox-1.26.6-Windows-x64.zip) and choose **Extract All**.
+2. Open the extracted **RuneBox** folder and run **Update RuneBox.cmd** to install [version 1.26.7](https://github.com/NovathJenkins/RuneForge-Offline/releases/tag/runeforge-v1.26.7).
+3. Run **RuneBox.cmd** and choose **Creative** or **Ironman**.
+
+**Already installed?** Close the game and run **Update RuneBox.cmd** in your current folder. This update fixes the opening swing and bounce timing in Verzik P2.
 
 First launch handles setup. Approve the Windows administrator prompt for the offline network lock. A **RuneBox** desktop shortcut is added for next time. No account, Java installation, or command-line steps are needed.
 
