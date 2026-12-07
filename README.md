@@ -1,5 +1,15 @@
 # RuneBox
 
+**[RuneBox 1.26.1 update](https://github.com/NovathJenkins/RuneForge-Offline/releases/tag/runeforge-v1.26.1)**
+
+Run **Update RuneBox.cmd** inside your existing game folder to install 1.26.1. This update includes the raid trainer changes, Real Mode and boss reset fixes. Your saves and settings carry over.
+
+If you need the updater, extract [RuneBox-Updater.zip](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.26.1/RuneBox-Updater.zip) into your game folder first.
+
+## New installations
+
+Extract the base download below and run **Update RuneBox.cmd** before playing to get 1.26.1.
+
 Download **[RuneBox 1.24.6 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.24.6/RuneBox-1.24.6-Windows-x64.zip)**.
 
 1. Click the **Windows download** above. You do not need GitHub's **Code** button or the **Source code** ZIP.
