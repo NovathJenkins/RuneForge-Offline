@@ -3,10 +3,10 @@
 ## New installations
 
 1. [Download RuneBox for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.26.6/RuneBox-1.26.6-Windows-x64.zip) and choose **Extract All**.
-2. Open the extracted **RuneBox** folder and run **Update RuneBox.cmd** to install [version 1.26.7](https://github.com/NovathJenkins/RuneForge-Offline/releases/tag/runeforge-v1.26.7).
+2. Open the extracted **RuneBox** folder and run **Update RuneBox.cmd** to install [version 1.26.8](https://github.com/NovathJenkins/RuneForge-Offline/releases/tag/runeforge-v1.26.8).
 3. Run **RuneBox.cmd** and choose **Creative** or **Ironman**.
 
-**Already installed?** Close the game and run **Update RuneBox.cmd** in your current folder. This update fixes the opening swing and bounce timing in Verzik P2.
+**Already installed?** Close the game and run **Update RuneBox.cmd** in your current folder. Version 1.26.8 adjusts Verzik P2 timing and adds shared attacks and live HP percentages to Maiden practice.
 
 First launch handles setup. Approve the Windows administrator prompt for the offline network lock. A **RuneBox** desktop shortcut is added for next time. No account, Java installation, or command-line steps are needed.
 
