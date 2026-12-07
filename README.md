@@ -1,16 +1,6 @@
 # RuneBox
 
-**[RuneBox 1.26.1 update](https://github.com/NovathJenkins/RuneForge-Offline/releases/tag/runeforge-v1.26.1)**
-
-Run **Update RuneBox.cmd** inside your existing game folder to install 1.26.1. This update includes the raid trainer changes, Real Mode and boss reset fixes. Your saves and settings carry over.
-
-If you need the updater, extract [RuneBox-Updater.zip](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.26.1/RuneBox-Updater.zip) into your game folder first.
-
-## New installations
-
-Extract the base download below and run **Update RuneBox.cmd** before playing to get 1.26.1.
-
-Download **[RuneBox 1.24.6 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.24.6/RuneBox-1.24.6-Windows-x64.zip)**.
+Download **[RuneBox 1.26.2 for Windows x64](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.26.2/RuneBox-1.26.2-Windows-x64.zip)**.
 
 1. Click the **Windows download** above. You do not need GitHub's **Code** button or the **Source code** ZIP.
 2. Right-click the downloaded ZIP and choose **Extract All**. Open the extracted **RuneBox** folder.
@@ -24,7 +14,7 @@ Close the game with **X** to save and stop the local server. **Log out** to retu
 
 Run **Update RuneBox.cmd** in your existing game folder. Older installations use **Update RuneForge.cmd** for the first update to RuneBox. The updater saves and closes the game, downloads changed files, verifies checksums and keeps your Creative and Ironman saves and plugin settings. Backups remain under `.offline/update-backups`. If a copy is interrupted, run the updater again before playing.
 
-If your installation has no updater, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.24.6/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Run **Update RuneBox.cmd** from that folder to keep your progress.
+If your installation has no updater, download **[the RuneBox updater](https://github.com/NovathJenkins/RuneForge-Offline/releases/download/runeforge-v1.26.2/RuneBox-Updater.zip)** and extract it into your existing game folder, beside `Play Offline Game.cmd`. Run **Update RuneBox.cmd** from that folder to keep your progress.
 
 Only the manually launched updater contacts GitHub. Gameplay remains network-blocked. Updates do not require a GitHub login, Python, Git, or another runtime download.
 
